@@ -1,0 +1,41 @@
+{
+  "1455632362082668679": {
+    "panel_channel_id": 1457198891698229432,
+    "panel_message_id": 1457208177509535913
+  },
+  "parties": {
+    "88195ce6": {
+      "party_id": "88195ce6",
+      "creator_id": 435573686515400705,
+      "members": {
+        "TANK": null,
+        "HEALER": null,
+        "DPS1": null,
+        "DPS2": null,
+        "SUPPORT": null
+      }
+    },
+    "ad6cc954": {
+      "party_id": "ad6cc954",
+      "creator_id": 435573686515400705,
+      "members": {
+        "TANK": 435573686515400705,
+        "HEALER": null,
+        "DPS1": null,
+        "DPS2": null,
+        "SUPPORT": null
+      }
+    },
+    "85b3ae3f": {
+      "party_id": "85b3ae3f",
+      "creator_id": 435573686515400705,
+      "members": {
+        "TANK": null,
+        "HEALER": null,
+        "DPS1": 435573686515400705,
+        "DPS2": null,
+        "SUPPORT": null
+      }
+    }
+  }
+}
